@@ -20,7 +20,7 @@ If you have any concerns about mixing or using Semaglutide, don't hesitate to co
 
 **Where can I buy Semaglutide online?**
  
-You can [buy cheapest semaglutide online](https://dragonpharmastore.com/peptides/1150-semaglutide-5mg.html), also known as **Ozempicor Rybelsus**, from [DragonPharmaStore.com](https://github.com/charlieemma/blog/wiki/DragonPharmaStore.com). It is a reputable online pharmacy that sells high-quality medicines and supplements at affordable prices. 
+You can [buy cheapest semaglutide online](https://dragonpharmastore.com/peptides/1150-semaglutide-5mg.html), also known as **Ozempicor Rybelsus**, from [DragonPharmaStore.com](https://dragonpharmastore.com/). It is a reputable online pharmacy that sells high-quality medicines and supplements at affordable prices. 
 They offer fast shipping and discreet packaging to ensure your privacy. Simply visit their website, search for Semaglutidein the search bar, and add it to your cart. 
 From there, you can complete the purchase process and have it delivered to your doorstep. Remember to always consult with a healthcare professional before starting any new medication regimen.
 
