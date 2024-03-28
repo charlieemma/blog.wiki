@@ -1,4 +1,4 @@
-Within the past few years, there’s an up rise of medical spa in Toronto. With that being said, Step into the world of https://philosophyofbeauty.ca/—a med spa that transcends the ordinary, offering an oasis of rejuvenation and renewal of your skin and beyond.
+Within the past few years, there’s an up rise of medical spa in Toronto. With that being said, Step into the world of https://philosophyofbeauty.ca/ —a med spa that transcends the ordinary, offering an oasis of rejuvenation and renewal of your skin and beyond.
 
 At this medical spa, the journey towards radiant skin and holistic well-being begins with a personalized consultation—a moment of connection where dreams and aspirations converge with expertise and innovation. Led by a team of seasoned professionals, each with a passion for their craft, clients are guided through a bespoke treatment plan tailored to their unique needs and desires.
 
