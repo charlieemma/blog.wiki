@@ -21,7 +21,9 @@ Indexed websites are essential for Search Engine Optimization (SEO). Proper inde
 **Driving Traffic:**
 
 Being indexed means you can attract organic traffic. For example, when a user types a specific keyword into Google, the search engine retrieves indexed websites that match that user’s query. The higher your site’s position in the search results, the more traffic you are likely to receive.
+
 **Establishing Authority:**
+
 Frequent indexing can signal to search engines that your website is actively maintained and relevant, which can boost your authority in your niche.
 
 **How to Ensure Your Website Gets Indexed**
