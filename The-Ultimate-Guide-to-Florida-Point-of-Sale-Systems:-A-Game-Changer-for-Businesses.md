@@ -29,7 +29,7 @@ At its core, a Point of Sale system is a combination of hardware and software th
 
 From small cafés in Miami to large retail chains in Orlando, various businesses can benefit from implementing a Florida POS system:
 
-**Retail Stores: **
+**Retail Stores:**
 
 hey can manage inventory in real-time, analyze sales trends, and offer loyalty programs to engage customers.
 
