@@ -60,7 +60,7 @@ Craftsmanship Creation: Use visual communication programming like Adobe Artist, 
 
 Typography and Informing: On the off chance that your pin incorporates message, select a clear text style that improves your message. Keep text brief and effective, taking into account the restricted space accessible on a button pin.
 
-**Openness:** Guarantee your plan is comprehensive and available. Consider utilizing general images or symbolism that can be effectively perceived and valued by different crowds.
+Openness: Guarantee your plan is comprehensive and available. Consider utilizing general images or symbolism that can be effectively perceived and valued by different crowds.
 
 ## Stage 4: Settling Your Plan
 
