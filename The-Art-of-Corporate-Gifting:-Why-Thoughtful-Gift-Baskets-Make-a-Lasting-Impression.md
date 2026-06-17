@@ -35,13 +35,13 @@ The corporate gifting industry continues to evolve, with several key trends shap
 
 When selecting a corporate gifting partner, consider these factors:
 
-	**Reliability:** Can they guarantee on-time delivery, even for large orders?
+**Reliability:** Can they guarantee on-time delivery, even for large orders?
 
-	**Customization Options:** Do they offer branding, custom messaging, and flexible basket contents?
+**Customization Options:** Do they offer branding, custom messaging, and flexible basket contents?
 
-	**Quality Assurance:** Are products fresh, premium, and carefully curated?
+**Quality Assurance:** Are products fresh, premium, and carefully curated?
 
-	**Local Knowledge:** Do they understand the Calgary market and can they source local products?
+**Local Knowledge:** Do they understand the Calgary market and can they source local products?
 
 A trusted local provider can handle everything from small client appreciation gifts to large-scale employee recognition programs, ensuring consistency and quality across all your corporate gifting needs.
 
