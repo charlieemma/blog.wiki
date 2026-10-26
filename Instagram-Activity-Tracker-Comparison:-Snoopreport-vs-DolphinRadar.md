@@ -1,3 +1,5 @@
+![alt](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHOQSJx_93emhgcGpwc6jDBV0zlekWCsQhEp17UqIdIA&s=10)
+
 Instagram shows you your own activity and almost nothing about anyone else's. There is no public feed of what an account likes, no follower change log, and no official way to watch engagement patterns over time.
 
 That gap is the entire market for third-party trackers. If you are weighing up an [Instagram Activity Tracker](https://snoopreport.com/instagram-activity-tracker), Snoopreport and DolphinRadar are the two services most often compared. This article looks at what each verifiably does, using their own published documentation.
@@ -13,8 +15,6 @@ The documented capabilities are commenting moderation, content publishing, messa
 For developers evaluating this category, that is the important structural fact. Every Instagram activity tracker on the market works by observing publicly visible signals rather than by querying a private API, which shapes both what these tools can see and how complete their data can ever be.
 
 ## How Snoopreport Works
-
-![alt](https://www.google.com/search?sa=X&sca_esv=8f61873823fde815&lns_surface=44&hl=en-US&sxsrf=APpeQnusNbTxYfIym8yST4msvo8mHTGWGg%3A1793013294109&udm=50&lns_mode=un&source=lns.web.cntpubb&vsdim=1000%2C562&gsessionid=CM8jkXZWAYPTAQSIbyUO6qvbgoAUhEJxavkZ50K7SrjJYXvEub3gjQ&lsessionid=R2ZhXN1fEa61xz1uq1GF52c8S6WwDSmG-7GZSdJR_ZJJB2_g19HAsw&vsrid=CLCVlYKvjcj33QEQAhgBIiQ1NjgxODA4My04OTdhLTRiNDQtYjY4YS0yZGIzOGQyOTcyNjUygQEiAmx1KCVCcwoubGZlLWR1bW15OmRkZjgyNGE5LWJiNWYtNGE1MS04YTNmLTMzNzVkZjg4OWQ3MBJBCj8vYm5zL2x1L2JvcmcvbHUvYm5zL2xlbnMtZnJvbnRlbmQtYXBpL3Byb2QubGVucy1mcm9udGVuZC1hcGkvNDVaBAoCbHU4tsLb58bXlwNQAA&fbs=ABfTbFV1WSSU7DpEZkAqijB0ZC6kOCLMYBxhbaxoUP6yCysNODbnhzIsQ-Fp0QkwRBNDXfuy4Qpnw2w8HkuwCxawyZVKO6Z2hzdzDvJzMKfFJTJHVyN_A6dCBsC7VZr_TMX7uqD2ZKij&q=&vsint=&aep=1&ntc=1&cs=0&ved=2ahUKEwjE5-ODx9eXAxVYGRAIHYcpI4gQ2J8OegQIERAD&biw=1366&bih=641&dpr=1&mstk=AUtExfD1HBNsKEJv1rfnZzMBwpwVDT8C97c4Egg7kQ1J3djvUVCKoGj8lXmx1qSuSQFmCuu3ExMhnquxcdKH3HuDcXfkalXj7t7C0Ptcq9wuBy_F7fpMi1dQCnhiPIqxwoVtOwLf0nyXRKWxLaus2jbXmkC_emEg2sty4A_B2WJbpG2yY9oQvKoLf6yyq4Ufw5vrdBRxveLJcHCl2l_hKGzy0vZYriCRLDEhwpxGHfzEhjMY8-QBLswM65yjiX9cXr0Hzq8y8TJEysBJyYu8ws_v8gh36xSFBOmgfABEDNJ92X3-VsudJfLLolipfvQiWoYZv9LI5mm1_ps7pg&csuir=1&mtid=MTbfaqfVF5PHwPAPoMGEyAo#sv=CAMSswEabQovdHVybi10aXRsZS1pbWctTVRiZmFwRDdIT2Ezd1BBUHI3cVcwUWdfcG92NzJ2XzEQABoGTnBMS1hjIjAjdHVybi10aXRsZS1pbWctTVRiZmFwRDdIT2Ezd1BBUHI3cVcwUWdfcG92NzJ2XzEgHyo8CgASNm9wZW5lci10dXJuLXRpdGxlLWltZy1NVGJmYXBEN0hPYTN3UEFQcjdxVzBRZ19wb3Y3MnZfMRgAMAFQBBhDIPSS1vIOUgIIBA)
 
 Snoopreport monitors a public account's likes, follows and unfollows, then compiles them into periodic reports.
 
